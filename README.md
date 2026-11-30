@@ -7,9 +7,9 @@ A Comparative Machine Learning Study of Online Shopping Sessions
 
 This project explores how machine learning can predict whether an online visitor will complete a purchase based on their browsing behaviour and session-level attributes.
 
-Using the **Online Shoppers Purchasing Intention Dataset** from the UCI Machine Learning Repository, the project compares multiple classification algorithms, evaluates their performance, and investigates the factors influencing purchase predictions through feature importance and SHAP-based explainability.
+Using the **Online Shoppers Purchasing Intention Dataset** from the UCI Machine Learning Repository, the project compares multiple classification algorithms, evaluates their performance and investigates the factors influencing purchase predictions through feature importance and SHAP-based explainability.
 
-The study also examines the effects of class imbalance, feature selection, and decision-threshold adjustments on model performance.
+The study also examines the effects of class imbalance, feature selection and decision-threshold adjustments on model performance.
 
 ## Research Objectives
 
@@ -111,7 +111,7 @@ The project includes the following experiments:
 
 **Experiment 1: Exploratory Data Analysis**
 
-Analysed purchase distribution, visitor behaviour, browsing patterns, bounce rates, exit rates, and monthly purchasing trends.
+Analysed purchase distribution, visitor behaviour, browsing patterns, bounce rates, exit rates and monthly purchasing trends.
 
 **Experiment 2: Model Comparison**
 
